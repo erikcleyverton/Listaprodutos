@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+ margin: 0px;
+ padding: 0px;
+ box-sizing: border-box;
+ font-family: Bitter;
+
+}
+
+
+:root{
+    --branca: #ffffff;
+    --cor-fundo: #d8dbdf;
+    --botao1: #1D4ED8;
+    --botao2: #f4610c;
+    --cor1: #94b5a0;
+    --cor2: #F59E0B;
+
+}
+
+body{
+margin: 25px;
+
+}
